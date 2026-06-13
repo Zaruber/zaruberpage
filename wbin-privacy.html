@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="ru">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="light dark" />
+  <meta name="description" content="Политика конфиденциальности расширения WBin." />
+  <meta property="og:title" content="Политика конфиденциальности WBin" />
+  <meta property="og:description"
+    content="Какие данные собирает расширение WBin и как пользователь может отключить анонимную статистику." />
+  <meta property="og:type" content="website" />
+  <title>Политика конфиденциальности WBin</title>
+  <link rel="stylesheet" href="./styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+  <meta name="theme-color" content="#0b0b0f" />
+</head>
+
+<body>
+  <div class="bg-aurora" aria-hidden="true">
+    <div class="blob b1"></div>
+    <div class="blob b2"></div>
+    <div class="blob b3"></div>
+    <div class="glow"></div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./index.html">Zaruber</a>
+      <a class="btn btn-ghost privacy-back-link" href="./index.html#projects">Вернуться к проектам</a>
+    </div>
+  </header>
+
+  <main class="privacy-page">
+    <div class="container privacy-container">
+      <article class="card privacy-document">
+        <div class="card-body">
+          <div class="eyebrow">Расширение WBin</div>
+          <h1 class="privacy-title">Политика конфиденциальности</h1>
+          <p class="privacy-updated">Дата обновления: 13 июня 2026 года</p>
+
+          <p>
+            WBin использует анонимную статистику использования, чтобы понимать, какие функции расширения
+            востребованы, находить ошибки и улучшать интерфейс.
+          </p>
+
+          <section class="privacy-section">
+            <h2>Какие данные собираются</h2>
+            <ul>
+              <li>факт открытия всплывающего меню расширения;</li>
+              <li>нажатия на разделы WBin;</li>
+              <li>успешный или ошибочный запуск функции;</li>
+              <li>изменение порядка разделов в меню;</li>
+              <li>установка или обновление расширения;</li>
+              <li>версия расширения;</li>
+              <li>случайный анонимный идентификатор установки и технический идентификатор сессии.</li>
+            </ul>
+          </section>
+
+          <section class="privacy-section">
+            <h2>Какие данные не собираются</h2>
+            <p>WBin не передаёт в систему аналитики:</p>
+            <ul>
+              <li>имя, email, номер телефона и другие контактные данные;</li>
+              <li>идентификаторы аккаунтов Wildberries или Ozon;</li>
+              <li>адреса посещённых страниц;</li>
+              <li>артикулы, цены, финансовые отчёты и показатели кабинета продавца;</li>
+              <li>содержимое страниц;</li>
+              <li>cookies, пароли, токены и заголовки авторизации.</li>
+            </ul>
+          </section>
+
+          <section class="privacy-section">
+            <h2>Обработка данных</h2>
+            <p>
+              Анонимные события передаются по защищённому HTTPS-соединению в Google Analytics 4. Данные
+              используются только для анализа работы и улучшения WBin и не продаются третьим лицам.
+            </p>
+            <p>
+              Пользователь может в любой момент отключить отправку статистики кнопкой
+              «Статистика: вкл/выкл» в нижней части меню расширения.
+            </p>
+          </section>
+
+          <section class="privacy-section">
+            <h2>Контакты</h2>
+            <p>
+              По вопросам конфиденциальности можно обратиться в
+              <a class="link" href="https://t.me/+3g9fjC4OTn03MWYx" target="_blank" rel="noopener">
+                Telegram-сообщество WBin
+              </a>.
+            </p>
+          </section>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© <span id="year"></span> Zaruber</div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+
+</html>
