@@ -103,6 +103,21 @@
       "description": "Расширение Chrome: проверка цен и позиций товаров на Ozon и Wildberries по списку артикулов, сбор поисковой выдачи Ozon, экспорт в Excel и Google Таблицы."
     },
     {
+      "@type": "SoftwareApplication",
+      "@id": "https://zaruber.github.io/zaruberpage/#abtest",
+      "name": "WBin — A/B-тесты главного фото",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "macOS, Windows 10, Windows 11",
+      "inLanguage": "ru",
+      "url": "https://zaruber.github.io/wbin-abtest/",
+      "downloadUrl": "https://zaruber.github.io/wbin-abtest/",
+      "image": "https://zaruber.github.io/zaruberpage/img/abtest-list.webp",
+      "author": {
+        "@id": "https://zaruber.github.io/zaruberpage/#zaruber"
+      },
+      "description": "Программа для A/B-тестов главного фото на Wildberries и Ozon: по очереди ставит фото главным, считает показы, клики, CTR, корзины и заказы и определяет фото-победителя. Лицензионный ключ бесплатно для участников чата WBin."
+    },
+    {
       "@type": "SoftwareSourceCode",
       "name": "Автоответы на отзывы Wildberries",
       "programmingLanguage": "Python",
@@ -137,6 +152,14 @@
       "@type": "FAQPage",
       "@id": "https://zaruber.github.io/zaruberpage/#faq",
       "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Как провести A/B-тест главного фото на Wildberries или Ozon?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Программа WBin для A/B-тестов сама по очереди ставит каждое фото карточки главным, копит показы через рекламную кампанию и считает CTR, корзины и заказы по каждому фото. Работает на macOS и Windows, лицензионный ключ бесплатно выдаётся участникам чата WBin."
+          }
+        },
         {
           "@type": "Question",
           "name": "Каким расширением посмотреть СПП на свои товары Wildberries?",
@@ -364,6 +387,37 @@
         </div>
 
         <div class="grid">
+          <article class="card project project-wide" aria-labelledby="abtest-title">
+            <div class="card-body">
+              <div class="project-top">
+                <div class="eyebrow">Mac и Windows</div>
+                <span class="free-badge">Ключ бесплатно для участников чата</span>
+              </div>
+              <h3 class="card-title" id="abtest-title">WBin — A/B-тесты главного фото</h3>
+              <p class="card-subtitle">Сам по очереди ставит каждое фото главным на Wildberries и Ozon, считает показы,
+                клики, CTR, корзины и заказы — и показывает фото-победителя.</p>
+              <ul class="rows">
+                <li><b>Бюджет и срок заранее</b><span>Перед запуском видно, сколько показов нужно, сколько это стоит
+                    и сколько дней займёт тест.</span></li>
+                <li><b>Wildberries и Ozon</b><span>Несколько кабинетов в одном окне, кампанию для теста на WB
+                    программа может создать сама.</span></li>
+                <li><b>Ключи остаются у вас</b><span>Кабинеты и токены API хранятся только на вашем компьютере,
+                    лицензия проверяется без интернета.</span></li>
+              </ul>
+              <div class="card-actions">
+                <a class="btn btn-primary" href="https://zaruber.github.io/wbin-abtest/" target="_blank"
+                  rel="noopener">Скачать программу</a>
+                <a class="btn btn-ghost" href="https://t.me/+qnnTO_3AU0I3Zjhh" target="_blank" rel="noopener">Получить
+                  ключ в чате</a>
+              </div>
+            </div>
+            <a class="project-shot" href="https://zaruber.github.io/wbin-abtest/" target="_blank" rel="noopener"
+              tabindex="-1" aria-hidden="true">
+              <img src="./img/abtest-list.webp" width="1920" height="1200" loading="lazy"
+                alt="Главное окно WBin: список A/B-тестов с CTR каждого фото" />
+            </a>
+          </article>
+
           <article class="card project">
             <div class="card-body">
               <div class="project-top">
@@ -502,6 +556,10 @@
           <details class="faq-item">
             <summary>Как посмотреть конкурентов в своей категории на Wildberries?</summary>
             <p>В WBin есть раздел «Конкурентный анализ»: топ-10 продавцов категории по дням, ваше место и соседи, а также топ-50 карточек по поисковому запросу с ценой, остатком и размерами. Для этого раздела в кабинете нужна подписка WB «Джем».</p>
+          </details>
+          <details class="faq-item">
+            <summary>Как провести A/B-тест главного фото на Wildberries или Ozon?</summary>
+            <p>Программа WBin для A/B-тестов сама по очереди ставит каждое фото карточки главным, копит показы через рекламную кампанию и считает CTR, корзины и заказы по каждому фото. Работает на macOS и Windows, лицензионный ключ бесплатно выдаётся участникам чата WBin.</p>
           </details>
           <details class="faq-item">
             <summary>Как сравнить цены на Ozon и Wildberries по списку артикулов?</summary>
