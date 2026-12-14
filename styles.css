@@ -219,6 +219,105 @@ summary:focus-visible {
   margin-top: 28px;
 }
 
+/* фон первого экрана: плавающие по диагонали точечные термины */
+.hero {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  user-select: none;
+  -webkit-mask-image: linear-gradient(90deg, rgba(0, 0, 0, 0.35) 0%, #000 55%), linear-gradient(180deg, transparent 0%, #000 18%, #000 78%, transparent 100%);
+  -webkit-mask-composite: source-in;
+  mask-image: linear-gradient(90deg, rgba(0, 0, 0, 0.35) 0%, #000 55%), linear-gradient(180deg, transparent 0%, #000 18%, #000 78%, transparent 100%);
+  mask-composite: intersect;
+}
+
+.hero-bg-rows {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 180%;
+  display: flex;
+  flex-direction: column;
+  gap: clamp(18px, 2.6vw, 30px);
+  transform: translate(-50%, -50%) rotate(-12deg);
+}
+
+.tk {
+  display: flex;
+  width: max-content;
+  font-family: var(--dots);
+  font-size: clamp(22px, 3vw, 36px);
+  font-weight: 340;
+  font-variation-settings: 'ROND' 100;
+  line-height: 1;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  color: rgba(255, 255, 255, 0.075);
+  animation: tk-move 90s linear infinite;
+  will-change: transform;
+}
+
+.tk > div {
+  display: flex;
+  align-items: center;
+  flex: none;
+}
+
+.tk span,
+.tk b {
+  padding: 0 0.55em;
+  font-weight: inherit;
+}
+
+.tk b {
+  color: rgba(217, 168, 255, 0.2);
+}
+
+.tk i {
+  font-style: normal;
+  color: rgba(255, 255, 255, 0.05);
+}
+
+.tk:nth-child(even) {
+  animation-direction: reverse;
+}
+
+.tk-1 { margin-left: -4%; animation-duration: 80s; }
+.tk-2 { margin-left: -18%; font-size: clamp(16px, 2vw, 24px); animation-duration: 70s; }
+.tk-3 { margin-left: -10%; animation-duration: 100s; }
+.tk-4 { margin-left: -24%; font-size: clamp(16px, 2vw, 24px); animation-duration: 75s; }
+.tk-5 { margin-left: -8%; animation-duration: 95s; }
+.tk-6 { margin-left: -16%; font-size: clamp(16px, 2vw, 24px); animation-duration: 85s; }
+.tk-7 { margin-left: -2%; animation-duration: 105s; }
+.tk-8 { margin-left: -20%; font-size: clamp(16px, 2vw, 24px); animation-duration: 78s; }
+.tk-9 { margin-left: -12%; animation-duration: 92s; }
+.tk-10 { margin-left: -26%; font-size: clamp(16px, 2vw, 24px); animation-duration: 72s; }
+
+@media (max-width: 720px) {
+  .hero-bg {
+    opacity: 0.55;
+  }
+}
+
+@keyframes tk-move {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tk {
+    animation: none;
+  }
+}
+
 /* ---------- Разделы ---------- */
 .section {
   padding: 0 0 72px;
